@@ -105,7 +105,7 @@ function App() {
               </>
             )}
           </h1>
-          <p>💗</p>
+          <p>💗✨💗</p>
         </section>
 
         <Countdown
