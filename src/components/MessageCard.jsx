@@ -13,10 +13,9 @@ function MessageCard({ isActive }) {
   const curtainHintRef = useRef(null);
   const messageContentRef = useRef(null);
 
-  const message = `Riddhi!!,
-
+  const message = `
 Riddhiii, Riddhu, Sonu…
-I don’t even have a proper nickname for you yet —
+I don’t even have a proper nickname for you yet -
 maybe because nothing feels good enough.
 
 But happy birthday,
@@ -31,7 +30,7 @@ without trying too hard.
 
 So here’s what I can say:
 Stay happy, always.
-May God help you achieve everything your heart wants —
+May God help you achieve everything your heart wants -
 the things you dream silently
 and the things you’re brave enough to say out loud.
 
@@ -41,7 +40,7 @@ and people who choose you the way you deserve to be chosen.
 
 And maybe…
 as time goes on,
-I’ll find a nickname that fits you perfectly —
+I’ll find a nickname that fits you perfectly -
 something sweet, something yours.
 
 Until then,
@@ -49,9 +48,9 @@ just know you’re special in ways words still haven’t learned to describe.
 And I’m glad our paths crossed,
 even if it’s only been a little while.
 
-Once again, happy birthday, Riddhu. 💛
+Once again, happy birthday, Riddhu.❤️
 
-— Suraj`;
+- Suraj`;
 
   // Handle page transitions
   useEffect(() => {

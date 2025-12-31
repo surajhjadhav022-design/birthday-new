@@ -19,7 +19,7 @@ function Countdown({ onBirthdayReached, birthdayReached }) {
     // 🎂 SET YOUR BIRTHDAY DATE & TIME HERE 🎂
     // ═══════════════════════════════════════════════════════════════
 
-    const targetDate = new Date("2025-12-31T23:59:59");
+    const targetDate = new Date("2025-12-31T19:14:00");
 
     // 📝 HOW TO USE:
     // Replace the date above with your actual birthday
